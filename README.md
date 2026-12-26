@@ -2,6 +2,8 @@
 
 A small, read-only, zero-dependency Python command-line wrapper around a **local [Ollama](https://ollama.com) server** running a Qwen model (default `qwen3.5:9b`). It summarizes documents, suggests folders for filenames as structured JSON, and reads images (optionally with an Apple Vision OCR first pass on macOS).
 
+![qwen-local CLI preview](assets/preview.png)
+
 The helper only ever talks to `http://127.0.0.1:11434`, never writes, moves, or deletes your files, and never executes anything that comes from model output. Every successful result is marked `"suggestion_only": true`: treat it as a suggestion and verify it.
 
 ## Prerequisites
